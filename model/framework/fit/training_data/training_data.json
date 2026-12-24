@@ -23,9 +23,9 @@
       "data_license": "CC-BY-SA-3.0",
       "data_license_source": "https://chembl.gitbook.io/chembl-interface-documentation/about",
       "data_license_basis": "database-terms",
-      "evidence": "The shipped file is identical to mol2mol_medium_similarity.prior in the REINVENT4 deposit (Zenodo 15641297, md5 78b75e47), and its metadata says ChEMBL 28. He et al. 2022 (PMC8962145), table 2: 4,543,472 training pairs. The paper's data statement links the deposit; its data/similarity/train.csv has 6,543,684 pairs with a Tanimoto column, which includes this band (counted 2026-12-24).",
+      "evidence": "The shipped file is identical to mol2mol_medium_similarity.prior in the REINVENT4 deposit (Zenodo 15641297, md5 78b75e47), and its metadata says ChEMBL 28. He et al. 2022 (PMC8962145), table 2: 4,543,472 training pairs. The paper's data statement links the deposit; its data/similarity/train.csv has 6,543,684 pairs with a Tanimoto column, of which 2,000,212 are the high-similarity set (0.7 and above); the other 4,543,472 are this one (counted 2026-12-24).",
       "confidence": "high",
-      "note": "4,543,472 training pairs from publications of 2000 to 2017; 286,682 validation (2018) and 327,606 test pairs (2019 to 2020). The number of molecules is not given. A separate file for this band was not checked, because the download stopped before the end."
+      "note": "4,543,472 training pairs from publications of 2000 to 2017; 286,682 validation (2018) and 327,606 test pairs (2019 to 2020). The number of molecules is not given. The exact pairs are the rows of data/similarity/train.csv with a Tanimoto similarity below 0.7."
     }
   ],
   "migration": {
