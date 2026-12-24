@@ -1,0 +1,36 @@
+{
+  "eos_id": "eos694w",
+  "slug": "reinvent4-mol2mol-medium-similarity",
+  "task": "Sampling",
+  "subtask": "Generation",
+  "status": "pointers_only",
+  "caveat": "The checkpoint file is called mol2mol_similarity.prior, but it is the medium-similarity prior: it was trained on pairs with a Tanimoto similarity from 0.5 to 0.7.",
+  "licence_note": "The pairs come from ChEMBL 28, CC BY-SA 3.0, kept from the October record. The authors' Zenodo deposit is CC BY 4.0.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "chembl28-pairs-medium-similarity",
+      "status": "pointer",
+      "dataset_role": "generative-training",
+      "dataset": "Pairs of molecules from the same publication in ChEMBL 28, Tanimoto similarity 0.5 to 0.7",
+      "label_type": "none",
+      "reason_code": "public_dataset",
+      "reason": "Public archive of 3.2 GB with all the pair sets of the paper, so it is linked.",
+      "dataset_url": "https://zenodo.org/records/6319821",
+      "data_license": "CC-BY-SA-3.0",
+      "data_license_source": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+      "data_license_basis": "database-terms",
+      "evidence": "The shipped file is identical to mol2mol_medium_similarity.prior in the REINVENT4 deposit (Zenodo 15641297, md5 78b75e47), and its metadata says ChEMBL 28. He et al. 2022 (PMC8962145), table 2: 4,543,472 training pairs. The paper's data statement links the deposit; its data/similarity/train.csv has 6,543,684 pairs with a Tanimoto column, which includes this band (counted 2026-12-24).",
+      "confidence": "high",
+      "note": "4,543,472 training pairs from publications of 2000 to 2017; 286,682 validation (2018) and 327,606 test pairs (2019 to 2020). The number of molecules is not given. A separate file for this band was not checked, because the download stopped before the end."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
